@@ -76,8 +76,9 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 --------------------------------------
 ### As of May 1, 2015
 * Ability to perform math from command line, including limited ability to perform math on 1D data sets.
-* Non-linear curve fitting via **curvefit**.
-* Visualize pairwise distance matrix from cluster analysis in 2D (**drawgraph**) or 3D (**drawgraph3d**).
-* Non-orthogonal grids (new keyword for **grid**, **boxref**). Usage:
+* **curvefit**: Non-linear curve fitting.
+* **cluster**:
+    * k-means clustering, `[kmeans clusters <n> [randompoint [kseed <seed>]] [maxit <iterations>]`
+    * Can visualize pairwise distance matrix from cluster analysis in 2D (`drawgraph`) or 3D (`drawgraph3d`).
+* **grid**: Non-orthogonal grids; new keyword `boxref`). Usage:
 `grid <filename> boxref <ref name/tag> <nx> <ny> <nz>`
-* K-means clustering (new keyword for **cluster**, **kmeans**, requires keyword **clusters**).
