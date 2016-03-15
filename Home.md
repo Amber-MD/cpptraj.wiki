@@ -67,7 +67,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Fix residue single char output (TYR mistakenly converted to R instead of Y).
 * Data sets should now be properly appended to by `readdata`.
 * Can be configured to use FFTW3 (`configure -fftw3 --with-fftw3=`).
-* Data sets can now be selected using wildcard chars '*' and '?', so one could for example specify C?[Life*] to get C1[Lifetime], C2[Lifelink], etc.
+* Data sets can now be selected using wildcard chars `*` and `?`, so one could for example specify `C?[Life*]` to get C1[Lifetime], C2[Lifelink], etc.
 
 #### Actions
 * **nastruct**:
