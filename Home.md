@@ -14,9 +14,13 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 #### General
 * Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
+* **rotdif** is now an Analysis.
 
 #### Actions
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
+* **nastruct**
+    * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
+    * Better handling of systems where base pairs break and reform.
 
 #### Analysis
 * **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc).
