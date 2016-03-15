@@ -29,8 +29,10 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Can be compiled without ARPACK (makes `diagmatrix` with larger matrices very slow).
 * Can output SYBYL atom types in Mol2 files.
 * Compressed (gzip/bzip2) input files can be read.
+* Add `keepext` keyword to the amber restart, ncrestart, mol2, and pdb file formats to keep the extension intact and prepend the set number to the extension instead (e.g. `out.X.pdb`).
 
 #### Actions
+* **esander**: Calculate energies from sander (PME/GB) if compiled with sander API.
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
 * **nastruct**
     * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
@@ -51,6 +53,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 #### Analysis
 * **vectormath**: Can perform calculations on two vectors each of size N, or one vector of size 1 and another vector of size N.
 * **ti**: Calculate average DV/DL from input data sets and perform Gaussian quadrature integration.
+* **modes**: Fix `fluct` and `displ` for when eigenvalues are not in units of cm^-1. Also add option `calcall` to not skip zero/negative eigenvectors.
 
 --------------------------------------
 ### As of September 24, 2015
