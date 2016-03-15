@@ -5,6 +5,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ##New In CPPTRAJ
 **_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
 
+--------------------------------------
 ### As of March 15, 2016
 #### File Formats
 * Charmm COR (read only)
@@ -13,6 +14,11 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * CCP4 Grid Density (read/write)
 
 #### General
+* **Across trajectory parallelization with cpptraj.MPI**. Input trajectory/ensemble reads/writes are now parallelized in cpptraj.MPI.
+    * New command **ensemblesize <n>** should be used with cpptraj.MPI to improve efficiency of ensemble set up in parallel.
+* Data files can be converted via command line, e.g. `cpptraj -d input.dat -w output.agr`
+* Simple math can be performed with 2D/3D (matrix/grid) data sets (addition, subtraction, etc).
+* Can be configured with both MPI and OpenMP at the same time.
 * Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
 * **rotdif** is now an Analysis.
 * Improved PDB handling: Read and write more information (insertion codes, chain IDs, CRYST1, CONECT records, etc).
@@ -20,6 +26,9 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Data sets can be concatenated with `dataset cat <dataset> <dataset> ...`
 * Can manipulate reference structures using **crdaction**, so e.g. reference coordinates can be stripped, translated, rotated, etc.
 * Can now read/write force information from NetCDF trajectory files.
+* Can be compiled without ARPACK (makes `diagmatrix` with larger matrices very slow).
+* Can output SYBYL atom types in Mol2 files.
+* Compressed (gzip/bzip2) input files can be read.
 
 #### Actions
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
@@ -32,6 +41,12 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
     * `calcnohb`: If specified base pair parameters will be calculated even if no hydrogen bonds present between previously found base pair.
 * **closest**: `center` option added for using center of mass of solute (instead of all atoms).
 * **symmrmsd**: Speedup; fixed bug in Hungarian algorithm that caused slow convergence.
+* **rms**
+    * savematrices: Save rotation matrices to data set `<name>[RM]`
+    * `nomod` keyword to prevent modification of coords even when calculating best-fit RMSD.
+* **rotate**
+    * Can rotate around axis created from two points defined by user: `axis0 <mask0> axis1 <mask1>`.
+    * Can rotate from rotation matrices data set (from e.g. `rms savematrices`): `usedata <set name> [inverse]`
 
 #### Analysis
 * **vectormath**: Can perform calculations on two vectors each of size N, or one vector of size 1 and another vector of size N.
