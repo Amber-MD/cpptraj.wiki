@@ -5,6 +5,15 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ##New In CPPTRAJ
 **_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
 
+### As of March 15, 2016
+#### File Formats
+* Charmm COR (read only)
+* Gromacs XVG (read only)
+* Gromacs GRO (read only)
+* Gromacs TOP (read only)
+#### Analysis
+* **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc).
+
 ### As of September 24, 2015
 * Ability to read and process constant pH REMD logs.
 * Ability to determine stats for different dimensions in `remlog` analysis.
