@@ -33,6 +33,14 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 #### Actions
 * **esander**: Calculate energies from sander (PME/GB) if compiled with sander API.
+* **diffusion**
+    * Now uses data set framework, can control of output format/precision etc.
+    * New syntax (old syntax still supported):
+```
+diffusion
+        [{out <filename> | separateout <suffix>}] [time <time per frame>]
+        [<mask>] [<set name>] [individual] [diffout <filename>] [nocalc]
+```
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
 * **nastruct**
     * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
