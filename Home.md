@@ -11,6 +11,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Gromacs XVG (read only)
 * Gromacs GRO (read only)
 * Gromacs TOP (read only)
+* CCP4 Grid Density (read/write)
 
 #### General
 * Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
@@ -20,20 +21,30 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
     * When using PDB as topology CONECT records now used in addition to automatic bond determination; can be turned off with `noconect`.
 * Can be configured to use FFTW3 (`configure -fftw3 --with-fftw3=`).
 * Will now compile under Windows.
+* Data sets can be concatenated with `dataset cat <dataset> <dataset> ...`
+* Can manipulate reference structures using **crdaction**, so e.g. reference coordinates can be stripped, translated, rotated, etc.
+* Can now read/write force information from NetCDF trajectory files.
 
 #### Actions
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
 * **nastruct**
     * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
     * Better handling of systems where base pairs break and reform.
+    * `allframes`: Recalculate base pairing each frame.
+    * `groovecalc`: Can now specify `3dna` to perform groove calculation of El Hassan and Calladine (as opposed to `simple` which is just based on phosphate/O4' distances).
+    * Calculation of Zp.
+    * New output column for `BP.<suffix>` file: `BP`, set to 1 if base pair present and 0 otherwise.
+    * `calcnohb`: If specified base pair parameters will be calculated even if no hydrogen bonds present between previously found base pair.
 * **closest**: `center` option added for using center of mass of solute (instead of all atoms).
 * **symmrmsd**: Speedup; fixed bug in Hungarian algorithm that caused slow convergence.
 
 #### Analysis
-* **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc).
+* **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc). Can perform calculations on two vectors each of size N, or one vector of size 1 and another vector of size N.
 * **wavelet**: Wavelet analysis on Cartesian coordinates.
 * **calcstate**: Assign states to frames based on data set criteria; resulting sets can be used in e.g. `lifetime` analysis.
 * **multicurve**: Non-linear curve fitting for multiple input data sets.
+* **avg**: `oversets` keyword; can now calculate average over multiple sets (as opposed to average of each individual set).
+* **ti**: Calculate average DV/DL from input data sets and perform Gaussian quadrature integration.
 
 ### As of September 24, 2015
 * Ability to read and process constant pH REMD logs.
