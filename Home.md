@@ -15,15 +15,25 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 #### General
 * Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
 * **rotdif** is now an Analysis.
+* Improved PDB handling:
+    * Read and write more information (insertion codes, chain IDs, CRYST1, CONECT records, etc).
+    * When using PDB as topology CONECT records now used in addition to automatic bond determination; can be turned off with `noconect`.
+* Can be configured to use FFTW3 (`configure -fftw3 --with-fftw3=`).
+* Will now compile under Windows.
 
 #### Actions
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
 * **nastruct**
     * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
     * Better handling of systems where base pairs break and reform.
+* **closest**: `center` option added for using center of mass of solute (instead of all atoms).
+* **symmrmsd**: Speedup; fixed bug in Hungarian algorithm that caused slow convergence.
 
 #### Analysis
 * **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc).
+* **wavelet**: Wavelet analysis on Cartesian coordinates.
+* **calcstate**: Assign states to frames based on data set criteria; resulting sets can be used in e.g. `lifetime` analysis.
+* **multicurve**: Non-linear curve fitting for multiple input data sets.
 
 ### As of September 24, 2015
 * Ability to read and process constant pH REMD logs.
