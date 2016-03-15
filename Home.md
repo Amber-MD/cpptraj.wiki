@@ -12,35 +12,48 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Gromacs XVG (read only)
 * Gromacs TOP (read only)
 * CCP4 Grid Density (read/write)
+* PDB files:
+    * Read and write more information (insertion codes, chain IDs, CRYST1, CONECT records, etc).
+    * Improved element determination.
+* OpenDX files
+    * `bincenter`: On write grid mesh can be aligned on grid bin centers instead of corners.
+    * `gridwrap`: Like `bincenter` but also wrap grid density.
+    * `gridext`: Like `bincenter` but also print an extra layer of empty bins.
+* NetCDF trajectory files: Can now read/write force information.
+* Mol2 files: `sybyltype`: Can output SYBYL atom types in Mol2 files if `AMBERHOME` is set.
+* Add `keepext` keyword to the amber restart, ncrestart, mol2, and pdb file formats to keep the extension intact and prepend the set number to the extension instead (e.g. `out.X.pdb`).
 
 #### General
 * **Across trajectory parallelization with cpptraj.MPI**. Input trajectory/ensemble reads/writes are now parallelized in cpptraj.MPI.
     * New command **ensemblesize <n>** should be used with cpptraj.MPI to improve efficiency of ensemble set up in parallel.
 * Data files can be converted via command line, e.g. `cpptraj -d input.dat -w output.agr`
+* `onlymembers <list>` keyword for trajout/outtraj; during ensemble run only write trajectory data for specified ensemble members.
 * Simple math can be performed with 2D/3D (matrix/grid) data sets (addition, subtraction, etc).
 * Can be configured with both MPI and OpenMP at the same time.
 * Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
 * **rotdif** is now an Analysis.
-* Improved PDB handling: Read and write more information (insertion codes, chain IDs, CRYST1, CONECT records, etc).
 * Will now compile under Windows.
-* Data sets can be concatenated with `dataset cat <dataset> <dataset> ...`
+* **dataset**
+    * Data sets can be concatenated with `dataset cat <dataset> <dataset> ...`
+    * Can create new data set with X values from one set and Y values from another: `dataset makexy <set1> <set2>`
 * Can manipulate reference structures using **crdaction**, so e.g. reference coordinates can be stripped, translated, rotated, etc.
-* Can now read/write force information from NetCDF trajectory files.
 * Can be compiled without ARPACK (makes `diagmatrix` with larger matrices very slow).
-* Can output SYBYL atom types in Mol2 files.
 * Compressed (gzip/bzip2) input files can be read.
-* Add `keepext` keyword to the amber restart, ncrestart, mol2, and pdb file formats to keep the extension intact and prepend the set number to the extension instead (e.g. `out.X.pdb`).
+* **dihedralscan** has been renamed **permutedihedrals** to better reflect what the command does.
 
 #### Actions
 * **esander**: Calculate energies from sander (PME/GB) if compiled with sander API.
 * **diffusion**
     * Now uses data set framework, can control of output format/precision etc.
-    * New syntax (old syntax still supported):
+    * New syntax, `average` is the default (old syntax still supported):
 ```
 diffusion
         [{out <filename> | separateout <suffix>}] [time <time per frame>]
         [<mask>] [<set name>] [individual] [diffout <filename>] [nocalc]
 ```
+    * Automatically calculate diffusion constants from linear regression.
+    * Fix orthothombic imaging bug.
+    * Support non-orthorhombic imaging; faster than having a preceding **unwrap**.
 * New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
 * **nastruct**
     * Base pairing detection improved. Can detect non-WC base pairing, and base pairs in multi-stranded systems (e.g. G-quadruplex.
@@ -57,11 +70,13 @@ diffusion
 * **rotate**
     * Can rotate around axis created from two points defined by user: `axis0 <mask0> axis1 <mask1>`.
     * Can rotate from rotation matrices data set (from e.g. `rms savematrices`): `usedata <set name> [inverse]`
+* **replicatecell**: Can now replicate more than 1 image in any direction.
 
 #### Analysis
 * **vectormath**: Can perform calculations on two vectors each of size N, or one vector of size 1 and another vector of size N.
 * **ti**: Calculate average DV/DL from input data sets and perform Gaussian quadrature integration.
 * **modes**: Fix `fluct` and `displ` for when eigenvalues are not in units of cm^-1. Also add option `calcall` to not skip zero/negative eigenvectors.
+* **curvefit**: Add `gauss` keyword to fit Gaussian.
 
 --------------------------------------
 ### As of September 24, 2015
