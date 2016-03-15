@@ -12,6 +12,12 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * Gromacs GRO (read only)
 * Gromacs TOP (read only)
 
+#### General
+* Non-data set file output from most Actions (e.g. `hbond avgout`) can be combined.
+
+#### Actions
+* New keyword `parmout <top file>` added to **closest** and **strip** commands for writing out topology files.
+
 #### Analysis
 * **vectormath**: Perform math with vector data sets (dot/cross product, angle from dot product, etc).
 
