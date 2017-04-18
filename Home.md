@@ -6,6 +6,38 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 **_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
 
 --------------------------------------
+### CPPTRAJ V17
+#### New Features and Enhancements
+* CUDA-enabled `closest`/`watershell` commands.
+* Additional general speed improvements for `closest`/`watershell` commands.
+* `comparetop` command for reporting differences between topologies.
+* Wavelet analysis via `wavelet`, with WAFEX (wavelet analysis feature extraction).
+* Handle very large systems (tested on ~11.6 M atoms).
+* Support Gromacx XTC format.
+* `nativecontacts` command can now track non-native contacts.
+* `autoimage` `anchor` keyword can now focus on specified region of molecule for tightly packed systems.
+* SPAM (`spam`) command now finished, works with OpenMP/MPI.
+* OpenMP parallelized `volmap` command.
+* GIST (`gist`) command speed improved (OpenMP), handles water models with extra points.
+#### Other Improvements
+* Can read custom nucleic acid bases in `nastruct` command.
+* Enable changing of matrix data set mode type for matrix read in from file.
+* Properly detect symmetric matrix data for read-in matrix data.
+* More consistent results with Intel compilers.
+* `sybylatom` and `sybylbond` options for Mol2 `trajout`, similar to antechamber `-ac` and `-bc` options.
+* `align` command for performing best-fit structure alignment.
+* New NetCDF cluster pairwise matrix format.
+* Sieved frames now included in `cluster` results calculations.
+* `cluster` pairwise matrices can be treated like data sets; used for multiple cluster commands, written in different formats, etc.
+* `cluster` hierarchical agglomerative action speedup via OpenMP.
+* More options for choosing best representative structures in clustering.
+* Force trajectories can now be processed.
+* Fix torsion analysis in the `stat` command.
+* `combinecrd` command now works with box info.
+* Improvements for printing topology information (`atoms`, `resinfo`, `molinfo`, etc). Output can be redirected to files.
+* CHARMM shape matrix data now properly handled.
+
+--------------------------------------
 ### As of March 15, 2016
 #### File Formats
 * Charmm COR (read only)
