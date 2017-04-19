@@ -6,11 +6,11 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 **_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
 
 --------------------------------------
-### Version 18.00 Beta
+### Version 18 Beta
 #### New Features and Enhancements
 * [Improvements to `hbond` command](https://github.com/Amber-MD/cpptraj/pull/485)
 
-### CPPTRAJ V17
+### CPPTRAJ Version 17 (April 18 2017)
 #### New Features and Enhancements
 * CUDA-enabled `closest`/`watershell` commands.
 * Additional general speed improvements for `closest`/`watershell` commands.
@@ -42,7 +42,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 * CHARMM shape matrix data now properly handled.
 
 --------------------------------------
-### As of March 15, 2016
+### CPPTRAJ Version 16 (March 15, 2016)
 #### File Formats
 * Charmm COR (read only)
 * Gromacs XVG (read only)
