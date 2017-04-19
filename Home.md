@@ -6,6 +6,10 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 **_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
 
 --------------------------------------
+### Version 18.00 Beta
+#### New Features and Enhancements
+* [Improvements to `hbond` command](https://github.com/Amber-MD/cpptraj/pull/485)
+
 ### CPPTRAJ V17
 #### New Features and Enhancements
 * CUDA-enabled `closest`/`watershell` commands.
