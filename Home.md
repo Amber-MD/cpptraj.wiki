@@ -1,8 +1,8 @@
-#Welcome to the CPPTRAJ wiki!
+# Welcome to the CPPTRAJ wiki!
 
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
-##New In CPPTRAJ
+## New In CPPTRAJ
 ### 2017-09-27
 [Expanded mask syntax](https://github.com/Amber-MD/cpptraj/pull/548):
 - Select by chain ID. `::`
