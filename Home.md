@@ -23,6 +23,12 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ```
 
 The chain ID and original residue number selection are most useful for PDB topology or Amber topology with PDB info added.
+
+### 2017-09-05
+[Fixes and enhancements for SPAM](https://github.com/Amber-MD/cpptraj/pull/539)
+- Distances are now properly imaged in the energy calculation.
+- The `purewater` calculation is now an order of magnitude faster.
+
 --------------------------------------
 ### Version 18 Beta
 #### New Features and Enhancements
