@@ -10,9 +10,19 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ::B@CA # Select all atoms named CA in chain B
 ```
 - Select by molecule number. `^`
-- Select by original (e.g. PDB) residue number. `:;`
+```
+^1,2:DC@P # Select all atoms named P in residues named DC in molecules 1 and 2
+```
+- Select by original (e.g. PDB) residue number. `:;` 
+```
+:;3-5,8-10 # Select residues originally numbered 3 through 5 and 8 through 10
+```
 - Select molecules by distance.
+```
+@5<^3.0 # Select all molecules within 3 Angstroms of atom number 5
+```
 
+The chain ID and original residue number selection are most useful for PDB topology or Amber topology with PDB info added.
 --------------------------------------
 ### Version 18 Beta
 #### New Features and Enhancements
