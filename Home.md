@@ -4,7 +4,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### 2017-09-27
-[Expanded mask syntax](https://github.com/Amber-MD/cpptraj/pull/548):
+[Expanded mask syntax](https://github.com/Amber-MD/cpptraj/pull/548)
 - Select by chain ID. `::`
 ```
 ::B@CA # Select all atoms named CA in chain B
@@ -28,6 +28,10 @@ The chain ID and original residue number selection are most useful for PDB topol
 [Fixes and enhancements for SPAM](https://github.com/Amber-MD/cpptraj/pull/539)
 - Distances are now properly imaged in the energy calculation.
 - The `purewater` calculation is now an order of magnitude faster.
+
+## 2017-08-21
+[Improvements to the 'check' Action](https://github.com/Amber-MD/cpptraj/pull/530)
+- `check` is now orders of magnitude faster due to pair list usage.
 
 --------------------------------------
 ### Version 18 Beta
