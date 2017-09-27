@@ -29,9 +29,23 @@ The chain ID and original residue number selection are most useful for PDB topol
 - Distances are now properly imaged in the energy calculation.
 - The `purewater` calculation is now an order of magnitude faster.
 
-## 2017-08-21
+### 2017-08-21
 [Improvements to the 'check' Action](https://github.com/Amber-MD/cpptraj/pull/530)
 - `check` is now orders of magnitude faster due to pair list usage.
+
+### 2017-08-11
+- Add support for reading energy terms from CHARMM output.
+- New modes for `dataset` command: `droppoints` and `keeppoints`:
+```
+  drop|keep}points {range <range arg> | [start <#>] [stop <#>] [offset <#>]}
+                   [name <output set>] <set arg1> ...
+    Drop specified points from or keep specified points in data set(s).
+```
+- New ways to modify dimension info for data sets with `dataset`:
+```
+  dim {xdim|ydim|zdim|ndim <#>} [label <label>] [min <min>] [step <step>]
+    Change specified dimension in set(s).
+```
 
 --------------------------------------
 ### Version 18 Beta
