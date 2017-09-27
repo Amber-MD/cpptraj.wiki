@@ -4,7 +4,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ##New In CPPTRAJ
 ### 2017-09-27
-Expanded mask syntax:
+Expanded mask syntax: #548
 - Select by chain ID. `::`
 - Select by molecule number. `^`
 - Select by original (e.g. PDB) residue number. `:;`
