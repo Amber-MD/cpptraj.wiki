@@ -3,7 +3,12 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ##New In CPPTRAJ
-**_Warning: This functionality by and large pertains to the development version of CPPTRAJ and should be used with caution._**
+### 2017-09-27
+Expanded mask syntax:
+- Select by chain ID. `::`
+- Select by molecule number. `^`
+- Select by original (e.g. PDB) residue number. `:;`
+- Select molecules by distance.
 
 --------------------------------------
 ### Version 18 Beta
