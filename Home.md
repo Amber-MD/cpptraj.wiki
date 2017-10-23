@@ -3,6 +3,41 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2017-10-17
+[Addition of some script-like syntax ('for', etc)](https://github.com/Amber-MD/cpptraj/pull/556)
+
+This adds `for` loops and script-like variables.
+- **Script variables**. Script variables start with `$` and are distinct from data sets. They can be set via the `set` command or are created via `for` loops (more on those below). E.g.
+```
+set prefix = OUTPUT_DIR/run1
+trajin mytraj.nc
+rmsd first :1-12 out $prefix/rmsd.dat
+rmsd first nofit :3 out $prefix/rmsd.dat
+```
+Script variables can be used pretty much anywhere. There are also special modes for `set`. You can set a variable to contain the total number of atoms, residues, or molecules in a mask, or you could set a variable to the current total number of input trajectory frames (i.e. from `trajin` statements). Script variables can also be appended to. Say you have two trajectories, one of length 100 and one of length 50:
+```
+trajin traj1.nc
+set split = trajinframes
+set split += ,
+trajin traj2.nc
+set split += trajinframes
+```
+The script variable `$split` would be set to `100,150` and could then be used e.g. for the `splitframes` arguments of the `cluster` command. The `show` command can be used to show all current script variables and their values.
+- **'for' loops**. Can do regular numerical for loops, e.g.
+```
+for i=1;i<10;i++
+  distance d$i @$i @20
+done
+```
+would add 10 `distance` commands named d1 - d10 between atoms 1-10 and atom 20. Can also do for loops for mask expressions, e.g.
+```
+for atoms Natom inmask :2-129@N&!:PRO atoms Hatom inmask :2-129@H v=1;v++
+  vector v$v $Natom ired $Hatom
+done
+```
+Would add vector commands for each N-H bond vector in residues 2-129 (skipping prolines).
+
+
 ### 2017-09-27
 [Expanded mask syntax](https://github.com/Amber-MD/cpptraj/pull/548)
 - Select by chain ID. `::`
