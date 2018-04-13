@@ -8,6 +8,11 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 Adds particle mesh Ewald electrostatics to the `energy` command. Reciprocal part of the sum is handled by the [helPME](https://github.com/andysim/helpme) library.
 
+### 2018-02-09
+[Add command to analyze Amber constant pH simulation output](https://github.com/Amber-MD/cpptraj/pull/579)
+
+Cpptraj can now read in and analyze Amber constant pH simulation data. See the PR for full details.
+
 ### 2017-10-17
 [Addition of some script-like syntax ('for', etc)](https://github.com/Amber-MD/cpptraj/pull/556)
 
