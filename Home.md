@@ -3,6 +3,11 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2018-02-22
+[Add particle mesh Ewald energy calculation](https://github.com/Amber-MD/cpptraj/pull/581)
+
+Adds particle mesh Ewald electrostatics to the `energy` command. Reciprocal part of the sum is handled by the [helPME](https://github.com/andysim/helpme) library.
+
 ### 2017-10-17
 [Addition of some script-like syntax ('for', etc)](https://github.com/Amber-MD/cpptraj/pull/556)
 
