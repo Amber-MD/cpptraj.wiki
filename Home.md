@@ -3,6 +3,11 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2018-05-18
+[Cluster analysis: add ability to save more than 1 representative structure per cluster](https://github.com/Amber-MD/cpptraj/pull/607)
+
+A new keyword, `savenreps <#>`, is now available for cluster analysis which allows the top `<#>` cluster representatives to be saved instead of just 1. See the PR for full details.
+
 ### 2018-02-22
 [Add particle mesh Ewald energy calculation](https://github.com/Amber-MD/cpptraj/pull/581)
 
