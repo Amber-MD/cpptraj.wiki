@@ -3,6 +3,11 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2018-07-27
+[3D data sets: More options when saving/reading 3D data sets.](https://github.com/Amber-MD/cpptraj/pull/624)
+
+3D data written in "standard" format can now be read back in by CPPTRAJ. One new keyword of particular note is `sparse`: 3D data sets in "standard" format can be written as sparse with this keyword, i.e. voxels (bins) with no population can be skipped, which can dramatically reduce the file size for sparse grids.
+
 ### 2018-05-18
 [Cluster analysis: add ability to save more than 1 representative structure per cluster](https://github.com/Amber-MD/cpptraj/pull/607)
 
