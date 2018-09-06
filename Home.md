@@ -3,6 +3,9 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2018-09-06
+[Ability to group 1D data sets in various ways when writing standard data files.](https://github.com/Amber-MD/cpptraj/pull/635)
+
 ### 2018-07-27
 [3D data sets: More options when saving/reading 3D data sets.](https://github.com/Amber-MD/cpptraj/pull/624)
 
