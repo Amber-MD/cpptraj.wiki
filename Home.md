@@ -5,6 +5,10 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ## New In CPPTRAJ
 ### 2019-05-02
 - [Support for calculating Lennard-Jones energy via PME to `energy` command.](https://github.com/Amber-MD/cpptraj/pull/666)
+- [Add the ability to cache `hbond series` data sets to disk instead of memory.](https://github.com/Amber-MD/cpptraj/pull/641)
+- [Add ability to grid by residue or by molecule to the `grid` command.](https://github.com/Amber-MD/cpptraj/pull/681)
+- [Add the ability to calculate radial distribution function `rdf`/`radial` by residue or by molecule.](https://github.com/Amber-MD/cpptraj/pull/656)
+- [Add ability to calculate velocity/force vectors to `vector` command.](https://github.com/Amber-MD/cpptraj/pull/658)
 - The `align` command accepts a mask that specifies which atoms to move: `move <mask>`
 - The `makestructure ref` mode now can be used to apply all recognized dihedral types from the reference structure instead of just phi/psi via an optional comma-separated list of dihedral type keywords: `'ref:<range>:<refname>[:<ref range>[:<dih types>]]'`
 - The `change` command has new keywords:
@@ -16,7 +20,9 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 - [`splitcoords` command for splitting molecules into separate trajectory frames.](https://github.com/Amber-MD/cpptraj/pull/636)
 - [Add `for <variable> in <comma-separated-list` for loop type.](https://github.com/Amber-MD/cpptraj/pull/636)
 - [Add `catcrd` command for concatenating multiple COORDS data sets.](https://github.com/Amber-MD/cpptraj/pull/666)
-
+- [Multiple analyses can be distributed over multiple single processes in MPI via `parallelanalysis`.](https://github.com/Amber-MD/cpptraj/pull/664)
+- [Add calculation of Hausdorff distance from matrix data.](https://github.com/Amber-MD/cpptraj/pull/664)
+- [Add ability to superimpose symmetry-related subunits of the simulation back onto one another via `xtalsymm` command.](https://github.com/Amber-MD/cpptraj/pull/672)
 
 ### 2018-09-06
 [Ability to group 1D data sets in various ways when writing standard data files.](https://github.com/Amber-MD/cpptraj/pull/635)
