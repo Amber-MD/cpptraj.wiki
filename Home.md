@@ -4,12 +4,18 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### 2019-05-02
+- [Support for calculating Lennard-Jones energy via PME to `energy` command.](https://github.com/Amber-MD/cpptraj/pull/666)
 - The `align` command accepts a mask that specifies which atoms to move: `move <mask>`
 - The `makestructure ref` mode now can be used to apply all recognized dihedral types from the reference structure instead of just phi/psi via an optional comma-separated list of dihedral type keywords: `'ref:<range>:<refname>[:<ref range>[:<dih types>]]'`
-- The `change` command has a new keyword, `addbond <atom1> <atom2>` which can be used to add a bond to the specified topology. Useful in conjunction with `combinecrd`.
+- The `change` command has new keywords:
+1. `addbond <atom1> <atom2>` which can be used to add a bond to the specified topology; Useful in conjunction with `combinecrd`.
+2. `chainid of <mask> to <value>` can be used to change the chain ID of residues in mask to specified value.
 - The `<start>` argument for `trajin` and `ensemble` can now be negative. When it is, it means "Start `<start>` frames before `<stop>`".
 - [New command-line flags for specifying input/output trajectory arguments](https://github.com/Amber-MD/cpptraj/pull/614): `-ya` and `-xa`.
-
+- [Major enhancements to `calcstate`](https://github.com/Amber-MD/cpptraj/pull/629), including more flexibility when defining states and more calculation and output options.
+- [`splitcoords` command for splitting molecules into separate trajectory frames.](https://github.com/Amber-MD/cpptraj/pull/636)
+- [Add `for <variable> in <comma-separated-list` for loop type.](https://github.com/Amber-MD/cpptraj/pull/636)
+- [Add `catcrd` command for concatenating multiple COORDS data sets.](https://github.com/Amber-MD/cpptraj/pull/666)
 
 
 ### 2018-09-06
