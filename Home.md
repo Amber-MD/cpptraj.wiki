@@ -3,6 +3,15 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2019-05-02
+- The `align` command accepts a mask that specifies which atoms to move: `move <mask>`
+- The `makestructure ref` mode now can be used to apply all recognized dihedral types from the reference structure instead of just phi/psi via an optional comma-separated list of dihedral type keywords: `'ref:<range>:<refname>[:<ref range>[:<dih types>]]'`
+- The `change` command has a new keyword, `addbond <atom1> <atom2>` which can be used to add a bond to the specified topology. Useful in conjunction with `combinecrd`.
+- The `<start>` argument for `trajin` and `ensemble` can now be negative. When it is, it means "Start `<start>` frames before `<stop>`".
+- [New command-line flags for specifying input/output trajectory arguments](https://github.com/Amber-MD/cpptraj/pull/614): `-ya` and `-xa`.
+
+
+
 ### 2018-09-06
 [Ability to group 1D data sets in various ways when writing standard data files.](https://github.com/Amber-MD/cpptraj/pull/635)
 
