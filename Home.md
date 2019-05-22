@@ -3,6 +3,11 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2019-05-22
+- [Add 'solventmask' keyword to 'closest' command for specifying solvent.](https://github.com/Amber-MD/cpptraj/pull/725)
+- [Can pass user-specified data sets to PDB output for e.g. putting arbitrary data in the B-factor/occupancy columns.](https://github.com/Amber-MD/cpptraj/pull/724) This can be useful for putting `atomicfluct` results into PDB files for visualization.
+- [New action: `time`.](https://github.com/Amber-MD/cpptraj/pull/722) Allows users to add/modify/remove time information from trajectory frames.
+
 ### 2019-05-02
 - [Support for calculating Lennard-Jones energy via PME to `energy` command.](https://github.com/Amber-MD/cpptraj/pull/666)
 - [Add the ability to cache `hbond series` data sets to disk instead of memory.](https://github.com/Amber-MD/cpptraj/pull/641)
