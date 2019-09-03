@@ -3,6 +3,13 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2019-09-03
+- [Calculate RMSD of dihedral angle values to those in a reference structure.](https://github.com/Amber-MD/cpptraj/pull/736)
+- [Added ability to write CHARMM coordinate files.](https://github.com/Amber-MD/cpptraj/pull/739)
+- Amplitudes calculated by the `pucker` command are now reported in degrees.
+- [The default PDB chain ID is now 'Z' instead of blank in order to better comply with the PDB standard.](https://github.com/Amber-MD/cpptraj/pull/747)
+- [Major rewrite of the DSSP (`secstruct`) action to better conform to the original DSSP paper.](https://github.com/Amber-MD/cpptraj/pull/748). Now by default `E`xtended and `B`ridge structure is reported instead of parallel/anti-parallel beta. Overall secondary structure detection and performance are greatly improved.
+
 ### 2019-05-22
 - [Add 'solventmask' keyword to 'closest' command for specifying solvent.](https://github.com/Amber-MD/cpptraj/pull/725)
 - [Can pass user-specified data sets to PDB output for e.g. putting arbitrary data in the B-factor/occupancy columns.](https://github.com/Amber-MD/cpptraj/pull/724) This can be useful for putting `atomicfluct` results into PDB files for visualization.
