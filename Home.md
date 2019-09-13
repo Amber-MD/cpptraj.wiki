@@ -3,6 +3,9 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### 2019-09-13
+- [New analysis command to calculate finite difference of data sets](https://github.com/Amber-MD/cpptraj/pull/753)
+
 ### 2019-09-03
 - [Calculate RMSD of dihedral angle values to those in a reference structure.](https://github.com/Amber-MD/cpptraj/pull/736)
 - [Added ability to write CHARMM coordinate files.](https://github.com/Amber-MD/cpptraj/pull/739)
