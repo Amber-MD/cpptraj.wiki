@@ -3,6 +3,50 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### February 2021
+- 02-11-2021: [Add `sscalc` keyword to `nastruct` action to tell `nastruct` to calculate parameters between consecutive bases in strands.]( https://github.com/Amber-MD/cpptraj/pull/881)
+
+### January 2021
+- 01-15-2021: **Version 5.0.0**. [Major changes to unit cell handling. Fix bugs in `gist`, `lie`, `pairdist` actions. Miscellaneous other fixes.]( https://github.com/Amber-MD/cpptraj/pull/870)
+
+### December 2020
+- 12-30-2020: [Speed up `volmap` calculation by 2-3x](https://github.com/Amber-MD/cpptraj/pull/869); citation: https://www.sciencedirect.com/science/article/abs/pii/S1093326321000012.  
+- 12-16-2020: [Add `restrict` keyword to `density` action to restrict calculation to a specific shape around specified axis.](https://github.com/Amber-MD/cpptraj/pull/867)
+
+### September 2020
+- 09-25-2020: [Add `nselectedout` keyword to `mask` action to print total number of selected atoms per frame.](https://github.com/Amber-MD/cpptraj/pull/848)
+- 09-23-2020: **Version 4.30.0.** [Handle non-contiguous molecules.](https://github.com/Amber-MD/cpptraj/pull/845)
+
+### August 2020
+- 08-24-2020: [Better control over printing of CONECT records to PDB files.](https://github.com/Amber-MD/cpptraj/pull/840)
+- 08-21-2020: [Fixes and improvements for `spam` and `volmap` actions, improved handling of 3D grids.](https://github.com/Amber-MD/cpptraj/pull/838)
+- 08-18-2020: **Version 4.29.2**. [Add a new command, `graft` which can be used to graft all or part of one COORDS set onto another COORDS set.(https://github.com/Amber-MD/cpptraj/pull/834)
+- 08-11-2020: [Can filter out alternate atom locations in PDB for the `parm` and `trajin` commands.](https://github.com/Amber-MD/cpptraj/pull/831)
+
+### June 2020
+- 06-14-2020: **Version 4.26.7**. [New command `evalplateau` which can be used to determine if a property has reached a plateau (i.e. "stabilized").](https://github.com/Amber-MD/cpptraj/pull/821) Used as part of an explicit solvent simulation preparation protocol outlined in https://aip.scitation.org/doi/abs/10.1063/5.0013849. 
+
+### April 2020
+- 04-22-2020: [Miscellaneous improvements to `makestructure`, `dssp`, `change`, and `bonds`; small `dssp` fix.](https://github.com/Amber-MD/cpptraj/pull/811)
+- 04-21-2020: [Add `shift` keyword to `dataset` command that can be used to apply offsets to data that match certain criteria.](https://github.com/Amber-MD/cpptraj/pull/810)
+- 04-10-2020: [The `datafilter` command can now modify data sets in-place.](https://github.com/Amber-MD/cpptraj/pull/809)
+
+### March 2020
+- 03-11-2020: [Add `noframespaces` keyword to `nastruct` action to prevent printing empty lines between frames in output.](https://github.com/Amber-MD/cpptraj/pull/804)
+
+### AmberTools 20 Release: Version 4.25.6
+
+### February 2020
+- 02-07-2020: **Version 4.25.4** [Add support for reading Desmond DTR trajectories.](https://github.com/Amber-MD/cpptraj/pull/796)
+
+### January 2020
+- 01-31-2020: [Enhancements to loops, including a new for loop, `datasetblocks`, that allows looping over subsets (blocks) of fixed size of a data set, or subsets of increasing size (cumulative).](https://github.com/Amber-MD/cpptraj/pull/789)
+- 01-09-2020: **Version 4.25.0** [GPU-enabled GIST.](https://github.com/Amber-MD/cpptraj/pull/787) See https://pubs.acs.org/doi/abs/10.1021/acs.jctc.9b00742.
+
+### October 2019
+- 10-18-2019: **Version 4.20.1** [Support for reading Gromacs TNG.](https://github.com/Amber-MD/cpptraj/pull/768)
+- 10-16-2019: [Add option to write ADP factors calculated from `atomicfluct` to output PDB files.](https://github.com/Amber-MD/cpptraj/pull/767)
+
 ### 2019-09-13
 - [New analysis command to calculate finite difference of data sets](https://github.com/Amber-MD/cpptraj/pull/753)
 
