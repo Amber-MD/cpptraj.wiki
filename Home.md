@@ -20,7 +20,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### August 2020
 - 08-24-2020: [Better control over printing of CONECT records to PDB files.](https://github.com/Amber-MD/cpptraj/pull/840)
 - 08-21-2020: [Fixes and improvements for `spam` and `volmap` actions, improved handling of 3D grids.](https://github.com/Amber-MD/cpptraj/pull/838)
-- 08-18-2020: **Version 4.29.2**. [Add a new command, `graft` which can be used to graft all or part of one COORDS set onto another COORDS set.(https://github.com/Amber-MD/cpptraj/pull/834)
+- 08-18-2020: **Version 4.29.2**. [Add a new command, `graft` which can be used to graft all or part of one COORDS set onto another COORDS set.](https://github.com/Amber-MD/cpptraj/pull/834)
 - 08-11-2020: [Can filter out alternate atom locations in PDB for the `parm` and `trajin` commands.](https://github.com/Amber-MD/cpptraj/pull/831)
 
 ### June 2020
