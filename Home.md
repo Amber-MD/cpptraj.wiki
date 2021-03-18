@@ -4,12 +4,13 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### March 2021
-- 03-15-2021: [Enhance the performance of the `permutedihedrals` and `randomizeions` commands.](https://github.com/Amber-MD/cpptraj/pull/887)
+- 03-15-2021: **Version 5.1.0**. [Enhance the performance of the `permutedihedrals` and `randomizeions` commands.](https://github.com/Amber-MD/cpptraj/pull/887)
 - 03-04-2021: [CPPTRAJ's configure can now automatically download and build external libraries if desired.](https://github.com/Amber-MD/cpptraj/pull/883)
 
 ### February 2021
-- 02-27-2021: [Add the ability to change the default random number generator.](https://github.com/Amber-MD/cpptraj/pull/882)
-- 02-11-2021: [Add `sscalc` keyword to `nastruct` action to tell `nastruct` to calculate parameters between consecutive bases in strands.]( https://github.com/Amber-MD/cpptraj/pull/881)
+- 02-27-2021: **Version 5.0.6**. [Add the ability to change the default random number generator.](https://github.com/Amber-MD/cpptraj/pull/882)
+- 02-11-2021: **Version 5.0.5**. [Add `sscalc` keyword to `nastruct` action to tell `nastruct` to calculate parameters between consecutive bases in strands.]( https://github.com/Amber-MD/cpptraj/pull/881)
+- 02-01-2021: **Version 5.0.4**. [Add new command `flatten`; can convert 1 or more matrices into 1D array(s) by summing or averaging elements.](https://github.com/Amber-MD/cpptraj/pull/877)
 
 ### January 2021
 - 01-15-2021: **Version 5.0.0**. [Major changes to unit cell handling. Fix bugs in `gist`, `lie`, `pairdist` actions. Miscellaneous other fixes.]( https://github.com/Amber-MD/cpptraj/pull/870)
