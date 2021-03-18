@@ -3,7 +3,12 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### March 2021
+- 03-15-2021: [Enhance the performance of the `permutedihedrals` and `randomizeions` commands.](https://github.com/Amber-MD/cpptraj/pull/887)
+- 03-04-2021: [CPPTRAJ's configure can now automatically download and build external libraries if desired.](https://github.com/Amber-MD/cpptraj/pull/883)
+
 ### February 2021
+- 02-27-2021: [Add the ability to change the default random number generator.](https://github.com/Amber-MD/cpptraj/pull/882)
 - 02-11-2021: [Add `sscalc` keyword to `nastruct` action to tell `nastruct` to calculate parameters between consecutive bases in strands.]( https://github.com/Amber-MD/cpptraj/pull/881)
 
 ### January 2021
