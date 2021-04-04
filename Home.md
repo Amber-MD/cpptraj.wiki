@@ -3,6 +3,9 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### April 2021
+- 04-04-2021: **Version 5.2.0**. [Add particle mesh Ewald option to GIST to speed up the non-bonded energy calculation.](https://github.com/Amber-MD/cpptraj/pull/889)
+
 ### March 2021
 - 03-15-2021: **Version 5.1.0**. [Enhance the performance of the `permutedihedrals` and `randomizeions` commands.](https://github.com/Amber-MD/cpptraj/pull/887)
 - 03-04-2021: [CPPTRAJ's configure can now automatically download and build external libraries if desired.](https://github.com/Amber-MD/cpptraj/pull/883)
