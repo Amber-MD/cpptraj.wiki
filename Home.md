@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### May 2021
+- 05-12-2021: **Version 5.3.3**. [Add the `multipucker` action for automatic calculation of multiple puckers.](https://github.com/Amber-MD/cpptraj/pull/902)
 ### April 2021
 - 04-04-2021: **Version 5.2.0**. [Add particle mesh Ewald option to GIST to speed up the non-bonded energy calculation.](https://github.com/Amber-MD/cpptraj/pull/889)
 
