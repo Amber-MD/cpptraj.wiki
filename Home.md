@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### August 2021:
+- 08-25-2021: **Version 5.4.1**. [Add ability to RMS-fit grids onto coordinates.](https://github.com/Amber-MD/cpptraj/pull/913)
 ### May 2021
 - 05-12-2021: **Version 5.3.3**. [Add the `multipucker` action for automatic calculation of multiple puckers.](https://github.com/Amber-MD/cpptraj/pull/902)
 ### April 2021
