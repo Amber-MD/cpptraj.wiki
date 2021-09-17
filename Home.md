@@ -3,7 +3,9 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
-### August 2021:
+### September 2021
+- 09-17-2021: **Version 6.0.0**. [Major cluster code rewrite. Can cluster on any combination of COORDS/1D sets and restart clustering from info files or custom cluster number vs time sets.](https://github.com/Amber-MD/cpptraj/pull/915)
+### August 2021
 - 08-25-2021: **Version 5.4.1**. [Add ability to RMS-fit grids onto coordinates.](https://github.com/Amber-MD/cpptraj/pull/913)
 ### May 2021
 - 05-12-2021: **Version 5.3.3**. [Add the `multipucker` action for automatic calculation of multiple puckers.](https://github.com/Amber-MD/cpptraj/pull/902)
