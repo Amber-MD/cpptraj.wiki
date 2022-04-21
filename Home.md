@@ -4,6 +4,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### March 2022
+- 03-30-2022: **Version 6.4.5**. [Add ability to create residue hydrogen bond interaction matrix with `hbond` command.](https://github.com/Amber-MD/cpptraj/pull/960)
 - 03-16-2022: **Version 6.4.3**. [Add the `keep` action. Opposite of `strip`; can also be used to only keep bridging waters from `hbond`.](https://github.com/Amber-MD/cpptraj/pull/957) 
 - 03-02-2022: **Version 6.4.0**. [Introduce the `prepareforleap` command for fast PDB-to-parameter file generation with LEaP.](https://github.com/Amber-MD/cpptraj/pull/951)
 ### February 2022
