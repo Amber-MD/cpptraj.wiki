@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### March 2022
+- 03-02-2022: *Version 6.4.0**. [Introduce the `prepareforleap` command for fast PDB-to-parameter file generation with LEaP.](https://github.com/Amber-MD/cpptraj/pull/951)
 ### February 2022
 - 02-28-2022: **Version 6.3.0**. [Improve convergence of entropy values in GIST.](https://github.com/Amber-MD/cpptraj/pull/947)
 - 02-16-2022: **Version 6.2.9**. [Add bridge time series and split analysis to hbond command.](https://github.com/Amber-MD/cpptraj/pull/948)
