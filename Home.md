@@ -4,7 +4,8 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### February 2022
-- 02-16-2022: **Version 6.3.0**. [Improve convergence of entropy values in GIST.](https://github.com/Amber-MD/cpptraj/pull/947)
+- 02-28-2022: **Version 6.3.0**. [Improve convergence of entropy values in GIST.](https://github.com/Amber-MD/cpptraj/pull/947)
+- 02-16-2022: **Version 6.2.9**. [Add bridge time series and split analysis to hbond command.](https://github.com/Amber-MD/cpptraj/pull/948)
 - 02-04-2022: **Version 6.2.5**. [Allow mask variables to be used in nested `for` loops.](https://github.com/Amber-MD/cpptraj/pull/941)
 - 02-01-2022: **Version 6.2.4**. [Add command to perform hydrogen mass repartitioning of topologies.](https://github.com/Amber-MD/cpptraj/pull/940)
 ### January 2022
