@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### January 2022
+- 01-18-2022: **Version 6.2.0**. [Improve the speed of some post-cluster calculations; cluster summary, best representatives frame calculation, and cluster silhouette calculation.](https://github.com/Amber-MD/cpptraj/pull/932).
 ### December 2021
 - 12-17-2021: **Version 6.1.0**. [Support the standard XYZ trajectory format.](https://github.com/Amber-MD/cpptraj/pull/927)
 ### October 2021
