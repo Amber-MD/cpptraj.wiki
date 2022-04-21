@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### February 2022
+- 02-01-2022: **Version 6.2.4**. [Add command to perform hydrogen mass repartitioning of topologies.](https://github.com/Amber-MD/cpptraj/pull/940)
 ### January 2022
 - 01-31-2022: **Version 6.2.3**. [Improve speed of hierarchical agglomerative clustering by an order of magnitude.](https://github.com/Amber-MD/cpptraj/pull/939)
 - 01-31-2022: **Version 6.2.2**. [Speed up the 6D entropy calculation in GIST.](https://github.com/Amber-MD/cpptraj/pull/938)
