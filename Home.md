@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### October 2021
+- 10-05-2021: **Version 6.0.1**. [Distance-based mask operator for residue centers.](https://github.com/Amber-MD/cpptraj/pull/920)
 ### September 2021
 - 09-17-2021: **Version 6.0.0**. [Major cluster code rewrite. Can cluster on any combination of COORDS/1D sets and restart clustering from info files or custom cluster number vs time sets.](https://github.com/Amber-MD/cpptraj/pull/915)
 ### August 2021
