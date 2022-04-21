@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### December 2021
+- 12-17-2021: **Version 6.1.0**. [Support the standard XYZ trajectory format.](https://github.com/Amber-MD/cpptraj/pull/927)
 ### October 2021
 - 10-05-2021: **Version 6.0.1**. [Distance-based mask operator for residue centers.](https://github.com/Amber-MD/cpptraj/pull/920)
 ### September 2021
