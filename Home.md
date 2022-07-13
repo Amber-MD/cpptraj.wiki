@@ -3,8 +3,15 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
-### March 2022
+### June 2022
+- 06-17-2022 **Version 6.8.1**. [Add ability to calculate RDF to a specified point.](https://github.com/Amber-MD/cpptraj/pull/973)
+- 06-07-2022 **Version 6.7.0**. [Extend GIST to mixtures and non-water solvents.](https://github.com/Amber-MD/cpptraj/pull/961)
+### March 2022 (continued)
 - 03-30-2022: **Version 6.4.5**. [Add ability to create residue hydrogen bond interaction matrix with `hbond` command.](https://github.com/Amber-MD/cpptraj/pull/960)
+
+### AmberTools 21 Release: Version 5.1.0
+
+### March 2022
 - 03-16-2022: **Version 6.4.3**. [Add the `keep` action. Opposite of `strip`; can also be used to only keep bridging waters from `hbond`.](https://github.com/Amber-MD/cpptraj/pull/957) 
 - 03-02-2022: **Version 6.4.0**. [Introduce the `prepareforleap` command for fast PDB-to-parameter file generation with LEaP.](https://github.com/Amber-MD/cpptraj/pull/951)
 ### February 2022
