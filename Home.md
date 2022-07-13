@@ -9,7 +9,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### March 2022 (continued)
 - 03-30-2022: **Version 6.4.5**. [Add ability to create residue hydrogen bond interaction matrix with `hbond` command.](https://github.com/Amber-MD/cpptraj/pull/960)
 
-### AmberTools 21 Release: Version 5.1.0
+### Amber 22 Release: Version 6.4.4
 
 ### March 2022
 - 03-16-2022: **Version 6.4.3**. [Add the `keep` action. Opposite of `strip`; can also be used to only keep bridging waters from `hbond`.](https://github.com/Amber-MD/cpptraj/pull/957) 
