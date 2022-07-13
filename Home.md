@@ -3,6 +3,9 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### July 2022
+- 07-11-2022 **Version 6.11.0**. [Add CUDA version of `radial` action.](https://github.com/Amber-MD/cpptraj/pull/979)
+- 07-01-2022 **Version 6.10.0**. [Add ability to extract rotation angles from rotation matrices and fix rotations around multiple axes.](https://github.com/Amber-MD/cpptraj/pull/978)
 ### June 2022
 - 06-17-2022 **Version 6.8.1**. [Add ability to calculate RDF to a specified point.](https://github.com/Amber-MD/cpptraj/pull/973)
 - 06-07-2022 **Version 6.7.0**. [Extend GIST to mixtures and non-water solvents.](https://github.com/Amber-MD/cpptraj/pull/961)
