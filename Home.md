@@ -4,6 +4,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### November 2022
+- 11-30-2022 **Version 6.16.1**. [Add `for indata` for loop for looping over elements of a data set.](https://github.com/Amber-MD/cpptraj/pull/1004)
 - 11-16-2022 **Version 6.16.0**. [Add NetCDF4/HDF5 trajectory support, and support for on-the-fly lossless or lossy compression of NetCDF4 trajectories.](https://github.com/Amber-MD/cpptraj/pull/999)
 ### August 2022
 - 08-10-2022 **Version 6.14.0**. [Speed up and OpenMP-parallelize `diffusion` and `unwrap` actions.](https://github.com/Amber-MD/cpptraj/pull/985)
