@@ -4,6 +4,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### July 2022
+- 07-20-2022 **Version 6.12.0**. [Add `nobondstoh` keyword to `energy` action for reproducing energies with constraints on bonds to H.](https://github.com/Amber-MD/cpptraj/pull/981)
 - 07-11-2022 **Version 6.11.0**. [Add CUDA version of `radial` action.](https://github.com/Amber-MD/cpptraj/pull/979)
 - 07-01-2022 **Version 6.10.0**. [Add ability to extract rotation angles from rotation matrices and fix rotations around multiple axes.](https://github.com/Amber-MD/cpptraj/pull/978)
 ### June 2022
