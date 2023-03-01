@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### August 2022
+- 08-10-2022 **Version 6.14.0**. [Speed up and OpenMP-parallelize `diffusion` and `unwrap` actions.](https://github.com/Amber-MD/cpptraj/pull/985)
 ### July 2022
 - 07-29-2022 **Version 6.12.2**. [Add quaternion-based RMSD calculation to `2drms` and `cluster`.](https://github.com/Amber-MD/cpptraj/pull/983)
 - 07-20-2022 **Version 6.12.0**. [Add `nobondstoh` keyword to `energy` action for reproducing energies with constraints on bonds to H.](https://github.com/Amber-MD/cpptraj/pull/981)
