@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### November 2022
+- 11-16-2022 **Version 6.16.0**. [Add NetCDF4/HDF5 trajectory support, and support for on-the-fly lossless or lossy compression of NetCDF4 trajectories.](https://github.com/Amber-MD/cpptraj/pull/999)
 ### August 2022
 - 08-10-2022 **Version 6.14.0**. [Speed up and OpenMP-parallelize `diffusion` and `unwrap` actions.](https://github.com/Amber-MD/cpptraj/pull/985)
 ### July 2022
