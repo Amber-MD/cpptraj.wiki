@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### March 2023
+- 03-09-2023 **Version 6.18.0**. [Fixes for nastruct, ZDNA and parallel DNA.](https://github.com/Amber-MD/cpptraj/pull/1018)
 ### December 2022
 - 12-05-2022 **Version 6.16.3**. [Add ability to write any data set to a NetCDF file.](https://github.com/Amber-MD/cpptraj/pull/1007)
 ### November 2022
