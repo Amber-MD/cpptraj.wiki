@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### August 2023
+- 08-23-2023 **Version 6.20.4**. [Add ability to change mass/charge to the `change` command.](https://github.com/Amber-MD/cpptraj/pull/1048)
 ### July 2023
 - 07-11-2023 **Version 6.19.6**. [Add ability to write axes, take user specified base pairs, and report all hydrogen bonds to `nastruct`.](https://github.com/Amber-MD/cpptraj/pull/1037)
 - 07-25-2023 **Version 6.20.2**. [Add ability to calculate total energy using OpenMM from the `energy` command.](https://github.com/Amber-MD/cpptraj/pull/1042)
