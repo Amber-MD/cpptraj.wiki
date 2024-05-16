@@ -4,24 +4,24 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ## New In CPPTRAJ
 ### May 2024
-- 05-07-24 **Version 6.25.2**.[Add `byfac` keyword to `change mass`/`change charge` commands to multiply mass/charge by a factor.](https://github.com/Amber-MD/cpptraj/pull/1079)
+- 05-07-2024 **Version 6.25.2**.[Add `byfac` keyword to `change mass`/`change charge` commands to multiply mass/charge by a factor.](https://github.com/Amber-MD/cpptraj/pull/1079)
 ### April 2024
-- 04-25-24 **Version 6.24.1**. [Add TICA, max/min distance calculation between groups of atoms, and non-coordinates data projection commands.](https://github.com/Amber-MD/cpptraj/pull/1075)
-- 04-29-24 **Version 6.25.1**. [Add `by` keyword to `change mass`/`change charge` commands to modify mass/charge by an offset.](https://github.com/Amber-MD/cpptraj/pull/1077)
+- 04-25-2024 **Version 6.24.1**. [Add TICA, max/min distance calculation between groups of atoms, and non-coordinates data projection commands.](https://github.com/Amber-MD/cpptraj/pull/1075)
+- 04-29-2024 **Version 6.25.1**. [Add `by` keyword to `change mass`/`change charge` commands to modify mass/charge by an offset.](https://github.com/Amber-MD/cpptraj/pull/1077)
 
 ### Amber 24 Release: Version 6.24.0
 
 ### February 2024
-- 02-02-24 **Version 6.23.1**. [Adds the `getbox` keyword to the `box` command to allow extracting unit cell, fractional cell, or symmetric shape matrix data.](https://github.com/Amber-MD/cpptraj/pull/1066)
-- 02-02-24 **Version 6.23.2**. [Adds the `--charge` command line flag for calculating charge and printing to stdout.](https://github.com/Amber-MD/cpptraj/pull/1067)
+- 02-02-2024 **Version 6.23.1**. [Adds the `getbox` keyword to the `box` command to allow extracting unit cell, fractional cell, or symmetric shape matrix data.](https://github.com/Amber-MD/cpptraj/pull/1066)
+- 02-02-2024 **Version 6.23.2**. [Adds the `--charge` command line flag for calculating charge and printing to stdout.](https://github.com/Amber-MD/cpptraj/pull/1067)
 ### December 2023
-- 12-13-23 **Version 6.22.2**. [Add ability to change names in `atommap` command.](https://github.com/Amber-MD/cpptraj/pull/1060)
+- 12-13-2023 **Version 6.22.2**. [Add ability to change names in `atommap` command.](https://github.com/Amber-MD/cpptraj/pull/1060)
 ### November 2023
-- 11-02-23 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
-- 11-17-23 **Version 6.22.0**. [Add MPI parallelism and rotatable grids to GIST.](https://github.com/Amber-MD/cpptraj/pull/1055)
-- 11-28-23 **Version 6.22.1**. [Add 'mergeres' keyword to `change` command.](https://github.com/Amber-MD/cpptraj/pull/1056)
+- 11-02-2023 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
+- 11-17-2023 **Version 6.22.0**. [Add MPI parallelism and rotatable grids to GIST.](https://github.com/Amber-MD/cpptraj/pull/1055)
+- 11-28-2023 **Version 6.22.1**. [Add 'mergeres' keyword to `change` command.](https://github.com/Amber-MD/cpptraj/pull/1056)
 ### September 2023
-- 09-22-23 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
+- 09-22-2023 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
 ### August 2023
 - 08-23-2023 **Version 6.20.4**. [Add ability to change mass/charge to the `change` command.](https://github.com/Amber-MD/cpptraj/pull/1048)
 ### July 2023
