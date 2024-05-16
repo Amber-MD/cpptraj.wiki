@@ -5,6 +5,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ## New In CPPTRAJ
 ### April 2024
 - 04-25-24 **Version 6.24.1**. [Add TICA, max/min distance calculation between groups of atoms, and non-coordinates data projection commands.](https://github.com/Amber-MD/cpptraj/pull/1075)
+- 04-29-24 **Version 6.25.1**. [Add `by` keyword to `change mass`/`change charge` commands to modify mass/charge by an offset.](https://github.com/Amber-MD/cpptraj/pull/1077)
 
 ### Amber 24 Release: Version 6.24.0
 
