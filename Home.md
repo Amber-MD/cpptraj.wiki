@@ -3,9 +3,14 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### June 2023
+- 06-08-2023 **Version 6.19.3**. [Add diffusion calculation from multiple time origins and toroidal-view preserving diffusion calculation.](https://github.com/Amber-MD/cpptraj/pull/1032)
 ### May 2023
 - 05-10-2023 **Version 6.19.0**. [Fix unwrapping and diffusion imaging for NPT trajectories.](https://github.com/Amber-MD/cpptraj/pull/1027)
 - 05-11-2023 **Version 6.19.1**. [Add ability to remove box fluctuations when unwrapping NPT trajectories (using `avgbox` and `unwrap`).](https://github.com/Amber-MD/cpptraj/pull/1028)
+
+### AmberTools 23 Release: Version 6.
+
 ### March 2023
 - 03-09-2023 **Version 6.18.0**. [Fixes for nastruct, ZDNA and parallel DNA.](https://github.com/Amber-MD/cpptraj/pull/1018)
 ### December 2022
