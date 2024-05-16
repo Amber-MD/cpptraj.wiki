@@ -19,11 +19,11 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### November 2023
 - 11-02-2023 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
 - 11-17-2023 **Version 6.22.0**. [Add MPI parallelism and rotatable grids to GIST.](https://github.com/Amber-MD/cpptraj/pull/1055)
-- 11-28-2023 **Version 6.22.1**. [Add 'mergeres' keyword to `change` command.](https://github.com/Amber-MD/cpptraj/pull/1056)
+- 11-28-2023 **Version 6.22.1**. [Add 'mergeres' keyword to `change` command for merging consecutive residues.](https://github.com/Amber-MD/cpptraj/pull/1056)
 ### September 2023
 - 09-22-2023 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
 ### August 2023
-- 08-23-2023 **Version 6.20.4**. [Add ability to change mass/charge to the `change` command.](https://github.com/Amber-MD/cpptraj/pull/1048)
+- 08-23-2023 **Version 6.20.4**. [Add ability to change mass/charge of selected atoms to the `change` command.](https://github.com/Amber-MD/cpptraj/pull/1048)
 ### July 2023
 - 07-11-2023 **Version 6.19.6**. [Add ability to write axes, take user specified base pairs, and report all hydrogen bonds to `nastruct`.](https://github.com/Amber-MD/cpptraj/pull/1037)
 - 07-25-2023 **Version 6.20.2**. [Add ability to calculate total energy using OpenMM from the `energy` command.](https://github.com/Amber-MD/cpptraj/pull/1042)
