@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### December 2023
+- 12-13-23 **Version 6.22.2**. [Add ability to change names in `atommap` command.](https://github.com/Amber-MD/cpptraj/pull/1060)
 ### November 2023
 - 11-02-23 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
 - 11-17-23 **Version 6.22.0**. [Add MPI parallelism and rotatable grids to GIST.](https://github.com/Amber-MD/cpptraj/pull/1055)
