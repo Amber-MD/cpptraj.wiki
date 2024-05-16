@@ -13,7 +13,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 
 ### February 2024
 - 02-02-24 **Version 6.23.1**. [Adds the `getbox` keyword to the `box` command to allow extracting unit cell, fractional cell, or symmetric shape matrix data.](https://github.com/Amber-MD/cpptraj/pull/1066)
-- 02-02-24 ***Version 6.23.2**. [Adds the `--charge` command line flag for calculating charge and printing to stdout.](https://github.com/Amber-MD/cpptraj/pull/1067)
+- 02-02-24 **Version 6.23.2**. [Adds the `--charge` command line flag for calculating charge and printing to stdout.](https://github.com/Amber-MD/cpptraj/pull/1067)
 ### December 2023
 - 12-13-23 **Version 6.22.2**. [Add ability to change names in `atommap` command.](https://github.com/Amber-MD/cpptraj/pull/1060)
 ### November 2023
