@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### July 2023
+- 07-11-2023 **Version 6.19.6**. [Add ability to write axes, take user specified base pairs, and report all hydrogen bonds to `nastruct`.](https://github.com/Amber-MD/cpptraj/pull/1037)
 ### June 2023
 - 06-08-2023 **Version 6.19.3**. [Add diffusion calculation from multiple time origins and toroidal-view preserving diffusion calculation.](https://github.com/Amber-MD/cpptraj/pull/1032)
 ### May 2023
