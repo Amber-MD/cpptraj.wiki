@@ -3,6 +3,7 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### September 2023 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
 ### August 2023
 - 08-23-2023 **Version 6.20.4**. [Add ability to change mass/charge to the `change` command.](https://github.com/Amber-MD/cpptraj/pull/1048)
 ### July 2023
