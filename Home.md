@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### November 2023
+- 11-02-23 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
 ### September 2023
 - 09-22-23 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
 ### August 2023
