@@ -6,6 +6,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### November 2023
 - 11-02-23 **Version 6.21.0**. [Add ability to utilize and manipulate internal coordinates](https://github.com/Amber-MD/cpptraj/pull/1053)
 - 11-17-23 **Version 6.22.0**. [Add MPI parallelism and rotatable grids to GIST.](https://github.com/Amber-MD/cpptraj/pull/1055)
+- 11-28-23 **Version 6.22.1**. [Add 'mergeres' keyword to `change` command.](https://github.com/Amber-MD/cpptraj/pull/1056)
 ### September 2023
 - 09-22-23 **Version 6.20.5**. [Add ability to calculate extended similarity score for structures.](https://github.com/Amber-MD/cpptraj/pull/1051)
 ### August 2023
