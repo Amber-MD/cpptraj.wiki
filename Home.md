@@ -3,6 +3,8 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 ## New In CPPTRAJ
+### October 2024
+- 10-18-2024 **Version 6.29.4**.[Add per-atom energy decomposition with support for PME.](https://github.com/Amber-MD/cpptraj/pull/1109)
 ### May 2024
 - 05-07-2024 **Version 6.25.2**.[Add `byfac` keyword to `change mass`/`change charge` commands to multiply mass/charge by a factor.](https://github.com/Amber-MD/cpptraj/pull/1079)
 ### April 2024
