@@ -3,9 +3,16 @@
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
 # New In CPPTRAJ
+### October 2025
+- 10-13-2025 **Version 6.29.19**. [Add ability to calculate average vector over frames with `vectormath average`.](https://github.com/Amber-MD/cpptraj/pull/1155)
+- 10-10-2025 **Version 6.29.18**. [Add new way to calculate bond dipoles via `vector bonddipole`.](https://github.com/Amber-MD/cpptraj/pull/1154)
+### September 2025
+- 09-12-2025 **Version 6.29.17**. [Add ability to calculate RDF using centers of mass.](https://github.com/Amber-MD/cpptraj/pull/1149)
+
+## AmberTools 25 Release: Version 6.29.13
+
 ### February 2025
 - 02-24-2025 **Version 6.29.10**. [Add ability to save individual energy components with energy decomposition.](https://github.com/Amber-MD/cpptraj/pull/1131)
-
 ### October 2024
 - 10-18-2024 **Version 6.29.4**. [Add per-atom energy decomposition with support for PME.](https://github.com/Amber-MD/cpptraj/pull/1109)
 ### May 2024
