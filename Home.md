@@ -2,10 +2,10 @@
 
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
-# New In CPPTRAJ
-
-## Major version update: CPPTRAJ Version 7
+# Major version update: CPPTRAJ Version 7
 **Version 7.00.0**. [Add the ability to fully build and parameterize systems from input coordinates in the same manner as Amber's LEaP, but faster and with more functionality.](https://github.com/Amber-MD/cpptraj/releases/tag/v7.00.0)
+
+# New In CPPTRAJ
 
 ## Amber 26 Release: Version 7.6.2
 
