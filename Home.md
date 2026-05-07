@@ -7,6 +7,8 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ## Major version update: CPPTRAJ Version 7
 **Version 7.00.0**. [Add the ability to fully build and parameterize systems from input coordinates in the same manner as Amber's LEaP, but faster and with more functionality.](https://github.com/Amber-MD/cpptraj/releases/tag/v7.00.0)
 
+## Amber 26 Release: Version 7.6.2
+
 ### March 2026
 - 03-26-2026 **Version 7.5.0**. [Improved solvation with truncated octahedral cells for very large systems.](https://github.com/Amber-MD/cpptraj/pull/1174)
 - 03-17-2026 **Version 7.3.0**. [Add support for reading/writing Hybrid36 atom/residue number fields in large PDB files.)[https://github.com/Amber-MD/cpptraj/pull/1171]
