@@ -14,7 +14,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 - 04-25-2024 **Version 6.24.1**. [Add TICA, max/min distance calculation between groups of atoms, and non-coordinates data projection commands.](https://github.com/Amber-MD/cpptraj/pull/1075)
 - 04-29-2024 **Version 6.25.1**. [Add `by` keyword to `change mass`/`change charge` commands to modify mass/charge by an offset.](https://github.com/Amber-MD/cpptraj/pull/1077)
 
-### Amber 24 Release: Version 6.24.0
+## Amber 24 Release: Version 6.24.0
 
 ### February 2024
 - 02-02-2024 **Version 6.23.1**. [Adds the `getbox` keyword to the `box` command to allow extracting unit cell, fractional cell, or symmetric shape matrix data.](https://github.com/Amber-MD/cpptraj/pull/1066)
@@ -38,7 +38,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 - 05-10-2023 **Version 6.19.0**. [Fix unwrapping and diffusion imaging for NPT trajectories.](https://github.com/Amber-MD/cpptraj/pull/1027)
 - 05-11-2023 **Version 6.19.1**. [Add ability to remove box fluctuations when unwrapping NPT trajectories (using `avgbox` and `unwrap`).](https://github.com/Amber-MD/cpptraj/pull/1028)
 
-### AmberTools 23 Release: Version 6.18.1
+## AmberTools 23 Release: Version 6.18.1
 
 ### March 2023
 - 03-09-2023 **Version 6.18.0**. [Fixes for nastruct, ZDNA and parallel DNA.](https://github.com/Amber-MD/cpptraj/pull/1018)
@@ -60,7 +60,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### March 2022 (continued)
 - 03-30-2022: **Version 6.4.5**. [Add ability to create residue hydrogen bond interaction matrix with `hbond` command.](https://github.com/Amber-MD/cpptraj/pull/960)
 
-### Amber 22 Release: Version 6.4.4
+## Amber 22 Release: Version 6.4.4
 
 ### March 2022
 - 03-16-2022: **Version 6.4.3**. [Add the `keep` action. Opposite of `strip`; can also be used to only keep bridging waters from `hbond`.](https://github.com/Amber-MD/cpptraj/pull/957) 
@@ -87,7 +87,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### April 2021
 - 04-04-2021: **Version 5.2.0**. [Add particle mesh Ewald option to GIST to speed up the non-bonded energy calculation.](https://github.com/Amber-MD/cpptraj/pull/889)
 
-### AmberTools 21 Release: Version 5.1.0
+## AmberTools 21 Release: Version 5.1.0
 
 ### March 2021
 - 03-15-2021: **Version 5.1.0**. [Enhance the performance of the `permutedihedrals` and `randomizeions` commands.](https://github.com/Amber-MD/cpptraj/pull/887)
@@ -126,7 +126,7 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 ### March 2020
 - 03-11-2020: [Add `noframespaces` keyword to `nastruct` action to prevent printing empty lines between frames in output.](https://github.com/Amber-MD/cpptraj/pull/804)
 
-### AmberTools 20 Release: Version 4.25.6
+## AmberTools 20 Release: Version 4.25.6
 
 ### February 2020
 - 02-07-2020: **Version 4.25.4** [Add support for reading Desmond DTR trajectories.](https://github.com/Amber-MD/cpptraj/pull/796)
