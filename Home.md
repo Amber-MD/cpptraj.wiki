@@ -5,8 +5,12 @@ Here you will find (hopefully) useful information on using and developing CPPTRA
 # New In CPPTRAJ
 
 ## Major version update: CPPTRAJ Version 7
-- 03-06-2026 **Version 7.00.0**. [Add the ability to fully build and parameterize systems from input coordinates in the same manner as Amber's LEaP, but faster and with more functionality.](https://github.com/Amber-MD/cpptraj/releases/tag/v7.00.0)
+**Version 7.00.0**. [Add the ability to fully build and parameterize systems from input coordinates in the same manner as Amber's LEaP, but faster and with more functionality.](https://github.com/Amber-MD/cpptraj/releases/tag/v7.00.0)
 
+### March 2026
+- 03-26-2026 **Version 7.5.0**. [Improved solvation with truncated octahedral cells for very large systems.](https://github.com/Amber-MD/cpptraj/pull/1174)
+- 03-17-2026 **Version 7.3.0**. [Add support for reading/writing Hybrid36 atom/residue number fields in large PDB files.)[https://github.com/Amber-MD/cpptraj/pull/1171]
+- 03-06-2026 **Version 7.00.0**. [Major version update: CPPTRAJ Version 7. Ability to build and parameterize systems.](https://github.com/Amber-MD/cpptraj/pull/1166)
 ### October 2025
 - 10-13-2025 **Version 6.29.19**. [Add ability to calculate average vector over frames with `vectormath average`.](https://github.com/Amber-MD/cpptraj/pull/1155)
 - 10-10-2025 **Version 6.29.18**. [Add new way to calculate bond dipoles via `vector bonddipole`.](https://github.com/Amber-MD/cpptraj/pull/1154)
