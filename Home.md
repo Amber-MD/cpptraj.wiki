@@ -2,11 +2,14 @@
 
 Here you will find (hopefully) useful information on using and developing CPPTRAJ.
 
-## New In CPPTRAJ
+# New In CPPTRAJ
+### February 2025
+- 02-24-2025 **Version 6.29.10**. [Add ability to save individual energy components with energy decomposition.](https://github.com/Amber-MD/cpptraj/pull/1131)
+
 ### October 2024
-- 10-18-2024 **Version 6.29.4**.[Add per-atom energy decomposition with support for PME.](https://github.com/Amber-MD/cpptraj/pull/1109)
+- 10-18-2024 **Version 6.29.4**. [Add per-atom energy decomposition with support for PME.](https://github.com/Amber-MD/cpptraj/pull/1109)
 ### May 2024
-- 05-07-2024 **Version 6.25.2**.[Add `byfac` keyword to `change mass`/`change charge` commands to multiply mass/charge by a factor.](https://github.com/Amber-MD/cpptraj/pull/1079)
+- 05-07-2024 **Version 6.25.2**. [Add `byfac` keyword to `change mass`/`change charge` commands to multiply mass/charge by a factor.](https://github.com/Amber-MD/cpptraj/pull/1079)
 ### April 2024
 - 04-25-2024 **Version 6.24.1**. [Add TICA, max/min distance calculation between groups of atoms, and non-coordinates data projection commands.](https://github.com/Amber-MD/cpptraj/pull/1075)
 - 04-29-2024 **Version 6.25.1**. [Add `by` keyword to `change mass`/`change charge` commands to modify mass/charge by an offset.](https://github.com/Amber-MD/cpptraj/pull/1077)
